@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Web gallery for browsing all Frontend Slides bold templates with live first-slide thumbnails.",
   "engines": {
-    "node": ">=26.13.1 <27"
+    "node": ">=26.14.0 <27"
   },
   "scripts": {
     "fetch": "node scripts/fetch-templates.mjs",
@@ -22,7 +22,7 @@
     "clsx": "^2.1.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tailwind-merge": "^3.7.1",
+    "tailwind-merge": "^3.7.2",
     "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {

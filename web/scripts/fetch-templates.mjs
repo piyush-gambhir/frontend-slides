@@ -13,8 +13,7 @@
 
 import { mkdir, writeFile, rm, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
 
 const REPO = 'zarazhangrui/beautiful-html-templates';
 const REF = process.env.TEMPLATES_REF || 'e5e204fb1f3b06290846e7dcd7aceddabeceec8c';
@@ -24,7 +23,7 @@ const raw = (p) => `https://raw.githubusercontent.com/${REPO}/${REF}/${p}`;
 const FIELDS = ['slug', 'name', 'tagline', 'mood', 'occasion', 'tone',
   'formality', 'density', 'scheme', 'best_for', 'avoid_for', 'slide_count'];
 
-const here = dirname(fileURLToPath(import.meta.url));
+const here = import.meta.dirname;
 const PUBLIC = join(here, '..', 'public');
 const TPL_DIR = join(PUBLIC, 'templates');
 const DATA_DIR = join(PUBLIC, 'data');
